@@ -1,0 +1,195 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  overflow: hidden;
+
+  background: linear-gradient(
+    135deg,
+    #0f172a,
+    #1e1b4b,
+    #312e81,
+    #0ea5e9,
+    #22c55e
+  );
+
+  background-size: 400% 400%;
+  animation: gradientMove 12s ease infinite;
+}
+
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+.left {
+  width: 35%;
+  padding: 30px;
+
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(18px);
+
+  border-right: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.left h1 {
+  color: white;
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+.left input,
+.left textarea {
+  width: 100%;
+  margin: 10px 0;
+  padding: 12px;
+
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+
+  outline: none;
+  transition: 0.3s;
+}
+
+.left input::placeholder,
+.left textarea::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.left textarea {
+  height: 150px;
+  resize: none;
+}
+
+.left input:focus,
+.left textarea:focus {
+  border-color: #38bdf8;
+  box-shadow: 0 0 15px rgba(56, 189, 248, 0.5);
+}
+
+.left button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+
+  background: linear-gradient(90deg, #06b6d4, #3b82f6, #9333ea);
+  color: white;
+
+  border: none;
+  border-radius: 12px;
+
+  cursor: pointer;
+  font-weight: bold;
+
+  transition: 0.3s;
+}
+
+.left button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(59, 130, 246, 0.6);
+}
+
+.right {
+  width: 65%;
+  padding: 30px;
+  overflow-y: auto;
+}
+
+.right h2 {
+  color: white;
+  margin-bottom: 20px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
+
+  border: 1px solid rgba(255, 255, 255, 0.2);
+
+  color: white;
+
+  padding: 15px;
+  margin-bottom: 15px;
+
+  border-radius: 16px;
+
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+
+  transition: 0.3s;
+  animation: fadeIn 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.card h3 {
+  margin-bottom: 5px;
+}
+
+.card p {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.btns {
+  margin-top: 10px;
+}
+
+.btns button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+
+  margin-right: 8px;
+
+  transition: 0.2s;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.btns button:hover {
+  transform: scale(1.1);
+}
+
+.btns button:first-child {
+  background: #4f46e5;
+  color: white;
+}
+
+.btns delete {
+  background: #dbd7d7;
+  color: white;
+}
