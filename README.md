@@ -1,16 +1,47 @@
-# React + Vite
+# 📝 Notes App (React JS)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Hey 👋  
+This is a simple Notes App that I built using React JS.  
+The main idea of this project is to practice React concepts like state management, component rendering, and basic CRUD operations.
 
-Currently, two official plugins are available:
+In this app, you can easily add your notes, edit them whenever needed, and delete them if they are no longer required. The UI is kept clean and modern with a smooth animated background.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## React Compiler
+## 🌟 What this project does
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- You can write a note with a title and description
+- You can add multiple notes and see them on the right side
+- You can edit any note anytime
+- You can delete notes you don’t need anymore
 
-## Expanding the ESLint configuration
+Everything updates instantly without refreshing the page.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🎨 UI Experience
+
+I tried to make the UI look modern and attractive.  
+It includes:
+
+- Animated gradient background
+- Glass-like card design (blur effect)
+- Smooth hover animations
+- Clean and simple layout
+
+The goal was to make it feel like a real productivity app.
+
+
+## 🛠️ Tech Used
+
+- React JS
+- JavaScript
+- CSS (for styling and animations)
+
+
+## 📁 How to run this project
+
+If you want to run this project on your system:
+
+```bash
+git clone https://github.com/yoginivaidya789/notes-app.git
+cd notes-app
+npm install
+npm run dev
